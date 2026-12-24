@@ -24,5 +24,8 @@ The redesign concentrated material near the highly loaded mount rather than unif
 
 <figure><a href="{{ '/assets/projects/project-07.png' | relative_url }}"><img src="{{ '/assets/projects/project-07.png' | relative_url }}" alt="V2 brace CAD" loading="lazy"></a><figcaption>Original V2 brace.</figcaption></figure>
 <figure><a href="{{ '/assets/projects/project-08.png' | relative_url }}"><img src="{{ '/assets/projects/project-08.png' | relative_url }}" alt="V3 tapered brace CAD" loading="lazy"></a><figcaption>Redesigned V3 tapered brace.</figcaption></figure>
+## Material selection
+Material selection was guided by the aircraft's weight budget, the bending loads at the mounting brace, and the need to manufacture and assemble the components reliably. Aluminum was considered for the brace because its low density and favorable stiffness-to-weight ratio make it suitable for lightweight structural components. The design comparison focused on increasing the section modulus through geometry rather than relying on a heavier material or uniformly thickening the part. The estimated brace mass increased from 16.3 g to 26.8 g per side while the root section modulus increased by a factor of 4.31. Final alloy and hardware specifications are not claimed here because they have not been confirmed.
+
 ## My contribution and outcome
 I developed the CAD assembly, established the static structural model, interpreted the stress distribution, and revised the brace geometry using section-property calculations. The V3 improvement is an analytical design estimate; it has not been confirmed by a subsequent finite element simulation or physical load test.
