@@ -1,0 +1,36 @@
+title: Arnav Pande | Engineering Portfolio
+name: Arnav Pande
+headline: Mechanical Engineering | University of Illinois Urbana-Champaign
+description: >-
+  Mechanical engineering student focused on mechanical design, testing, and manufacturing.
+  B.S. expected December 2027. Interested in how machines move, how parts fit together,
+  and what changes when a design leaves the screen.
+email: pandearnav2006@gmail.com
+external-links:
+  linkedin: arnav-pande-3032b7322
+  github: Arnav130
+url: "https://arnav130.github.io"
+baseurl: "/Arnavp.github.io"
+skills:
+  - category: Mechanical Design
+    tools: [SolidWorks, Creo, Fusion 360, GD&T, Engineering Drawings]
+  - category: Analysis and Simulation
+    tools: [ANSYS Mechanical, Dynamic Force Analysis, MATLAB, Python, Thermodynamics]
+  - category: Manufacturing and Prototyping
+    tools: [FDM 3D Printing, CNC, Siemens NX CAM, Tolerance Analysis, DFMA]
+  - category: Electromechanical Systems
+    tools: [Arduino, DC Motors, Gear Trains, LTspice, PWM]
+colors:
+  text: "#1b2833"
+  border: "#d9e1e6"
+  link: "#255b75"
+  highlight: "#17465d"
+  background: "#ffffff"
+  light_background: "#f0f5f7"
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+markdown: kramdown
+highlighter: rouge
+exclude: [README.md, LICENSE, Gemfile, Gemfile.lock]

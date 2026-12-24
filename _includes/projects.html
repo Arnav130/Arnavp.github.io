@@ -1,0 +1,25 @@
+<!-- SECTION 3: project -->
+<section id="projects" class="project-grid-section">
+    <h2>Projects</h2>
+
+    <div class="grid-container">
+        {% assign ordered_projects = site.projects | sort: 'order' %}
+        {% for item in ordered_projects %}
+    <a href="{{ item.url | relative_url }}" class="project-link">
+        <div class="project-card">
+            <img src="{{ item.cover | relative_url }}" alt="{{ item.cover_alt | escape }}" loading="lazy">
+            <h3 class="project-title">{{ item.title }}</h3>
+            <div class="project-skills">
+                {% for skill in item.skills %}
+                    <span class="skill">{{ skill }}</span>
+                {% endfor %}
+            </div>
+            <p class="project-description">{{ item.description }}</p>
+            <span class="read-more">Read more →</span>
+        </div>
+    </a>
+{% endfor %}
+    </div>
+
+
+ </section>
