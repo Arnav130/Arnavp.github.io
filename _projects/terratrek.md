@@ -21,4 +21,4 @@ I tested the motor at 9 V and 12 V and compared gear reductions from 8:1 to 16:1
 <figure><a href="{{ '/assets/projects/project-04.png' | relative_url }}"><img src="{{ '/assets/projects/project-04.png' | relative_url }}" alt="Four-bar linkage at crank angles of 30, 150 and 270 degrees" loading="lazy"></a><figcaption>Three crank positions from the four-bar model. The dashed line traces the foot relative to the chassis over one revolution.</figcaption></figure>
 
 ## Prototype and my role
-I contributed dynamic force analysis, assembly, ideation and final report writing. During assembly, we found that play in the joints let the legs shift under load. The torque calculations assumed rigid links. Improving joint stiffness became a priority for the next build.
+I contributed to CAD design, dynamic force analysis, mechanism development, and prototype assembly. I evaluated the torque requirements throughout the stepping cycle and helped integrate the drivetrain and leg mechanisms into a compact assembly. I also participated in design ideation, prototype testing, and final technical report writing.
