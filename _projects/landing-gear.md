@@ -5,12 +5,14 @@ title: "Aircraft landing gear"
 period: "UIUC SAE Aero · December 2026"
 description: "Trailing-arm landing gear design and static structural analysis for a lightweight competition aircraft concept."
 skills: ["SolidWorks","ANSYS Mechanical","Structural analysis","Design iteration"]
-cover: /assets/projects/landing-gear-assembly.webp
-cover_alt: "SolidWorks screenshot of the V2 trailing arm, shock absorber and wheel axle"
+cover: /assets/projects/landing-gear-full-assembly.webp
+cover_alt: "Full SolidWorks landing gear assembly showing both wheels, trailing arms, shocks and mounting crossbeam"
 ---
 
 ## Design requirements
 The objective was to develop a lightweight landing gear assembly for a 13.6 kg competition aircraft concept, accommodating 50 mm of wheel travel while transferring landing loads into a wooden truss fuselage. The design balanced structural stiffness, mass, suspension geometry, and packaging. A trailing-arm configuration provided a defined load path from the wheel axle through the suspension and crossbeam to the aircraft mount.
+
+<figure><a href="{{ '/assets/projects/landing-gear-assembly.webp' | relative_url }}"><img src="{{ '/assets/projects/landing-gear-assembly.webp' | relative_url }}" alt="SolidWorks close-up of the V2 trailing arm, shock absorber and wheel axle" loading="lazy"></a><figcaption>With the wheel removed, the V2 assembly shows how the shock connects the trailing arm to the upper mount.</figcaption></figure>
 
 ## Tracing the load
 I modeled the assembly in SolidWorks and imported it into ANSYS Mechanical to investigate structural behavior. The wheel offset creates a bending moment that must be carried by the brace and mounting structure. To examine this load path, I applied a 700 N static axle load to a nine-body model with the shock locked.
